@@ -1,0 +1,14 @@
+[project]
+name = "shorturl-app"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2,<1",
+    "pydantic>=2.14.4,<3",
+    "uvicorn>=0.55.0,<1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
