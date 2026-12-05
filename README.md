@@ -56,3 +56,13 @@ docker run -d -p 8001:80 -v shorturl_data:/app/data netology-shorturl:local
 Базы хранятся в именованных томах, поэтому данные сохраняются при пересоздании контейнеров.
 
 Проверить API можно через Swagger: [ToDo](http://localhost:8000/docs) и [Short URL](http://localhost:8001/docs).
+
+## Проверка через curl
+
+### ToDo
+
+![Создание, просмотр, изменение и удаление задачи](screenshots/todo.png)
+
+### Short URL
+
+![Создание короткой ссылки, редирект и просмотр статистики](screenshots/short-url.png)
