@@ -35,6 +35,13 @@ shorturl_app/.venv/bin/python -m uvicorn shorturl_app.main:app --port 8001
 
 ## Запуск через Docker
 
+Готовые образы на Docker Hub
+
+- [ToDo — gkitaev/todo-service:latest](https://hub.docker.com/r/gkitaev/todo-service/tags)
+- [Short URL — gkitaev/shorturl-service:latest](https://hub.docker.com/r/gkitaev/shorturl-service/tags)
+
+Чтобы собрать образы локально, выполни команды из корня проекта.
+
 ```bash
 docker build -t netology-todo:local ./todo_app
 docker build -t netology-shorturl:local ./shorturl_app
